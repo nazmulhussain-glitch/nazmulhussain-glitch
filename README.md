@@ -52,4 +52,4 @@ Artificial Intelligence | Machine Learning | Data Science | Software Development
 ## Connect With Me
 
 - **GitHub:** [nazmulhussain-glitch](https://github.com/nazmulhussain-glitch)
-- **LinkedIn:** Add your LinkedIn profile URL here.
+- **LinkedIn:** [Nazmul Hussain](https://www.linkedin.com/in/nazmul-hussain-522548367/)
